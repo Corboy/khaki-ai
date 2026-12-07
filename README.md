@@ -10,6 +10,12 @@ obsidian black na dhahabu ya 24K, rangi ya brand bila kubadilika.
 
 ---
 
+## Mtembezi au msanidi mpya
+
+- Kwa mteja: fungua chat kuuliza kuhusu huduma za studio. Bei na nafasi huthibitishwa na studio, si na msaidizi.
+- Kwa msanidi: anza na Quickstart hapa chini. Tumia credentials za majaribio na usiweke faili la mazingira au token kwenye Git.
+- Kwa mhakiki: pima njia ya mteja na ukurasa wa admin kando. Usitume ujumbe kwa mteja halisi unapojaribu handoff.
+
 ## Kuanza (Quickstart)
 
 ```bash
